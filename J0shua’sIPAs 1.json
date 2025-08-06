@@ -1,0 +1,46 @@
+{
+  "name": "J0shua’s IPAs",
+  "subtitle": "HELLOOOOO!1!1!1!1!",
+  "description": "I’ll either get ipas of games that already exist or maybe make my own game (probs once in a blue moon lol)",
+  "iconURL": "https://i.imgur.com/lffROlM.png",
+  "website": "https://altstudio.app/J0shua",
+  "patreonURL": "https://patreon.com/altstudio",
+  "tintColor": "#ff0092",
+  "featuredApps": [],
+  "headerURL": "https://i.imgur.com/lzPsHtK.png",
+  "apps": [
+    {
+      "name": "UNDERTALE",
+      "bundleIdentifier": "com.jockeholm.undertale",
+      "marketplaceID": "",
+      "developerName": "Toby Fox",
+      "subtitle": "UNDERTALE YAYTYAYAY",
+      "localizedDescription": "Undertael for iPhone lol \nI love purposely doing typos",
+      "iconURL": "https://i.imgur.com/YX9OEQT.png",
+      "tintColor": "#fc0404",
+      "category": "lifestyle",
+      "screenshots": [],
+      "versions": [
+        {
+          "downloadURL": "https://archive.org/undertale.ipa",
+          "size": 140600000,
+          "version": "2.0.0",
+          "buildVersion": null,
+          "date": "2025-08-06T21:33:00+02:00",
+          "localizedDescription": null,
+          "minOSVersion": null
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMainNibFile": "MainWindow-iPhone",
+          "NSMainNibFile~ipad": "MainWindow",
+          "NSMainNibFile~iphone": "MainWindow-iPhone"
+        }
+      },
+      "patreon": {}
+    }
+  ],
+  "news": []
+}
